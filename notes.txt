@@ -1,0 +1,3 @@
+hi so i am learning Git andd GitHub.
+This is my practice file.
+byeee.
