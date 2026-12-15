@@ -5,4 +5,5 @@ Year: second Year
 
 SECTION 2: PROJECT
 Project: Learning Git and GitHub
-Goal: Master version control and collaboration
+Goal: Master version control and collaborationNew unfinished work 
+Pull request practice 
