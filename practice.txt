@@ -1,0 +1,7 @@
+SECTION 1: COLLEGE
+College: MVJ College of Engineering
+Course: Computer Science
+
+SECTION 2: PROJECT
+Project: Learning Git
+Goal: Understand version control
