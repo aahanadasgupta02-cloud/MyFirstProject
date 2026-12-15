@@ -1,7 +1,7 @@
 SECTION 1: COLLEGE
 College: MVJ College of Engineering
-Course: CSE
-Year: First Year
+Course: Computer Science Engineering
+Year: second Year
 
 SECTION 2: PROJECT
 Project: Learning Git and GitHub
